@@ -62,3 +62,4 @@ Turn on deskew before anything else. A lot of what looks like OCR failure is a s
 Asprise and Asprise OCR SDK are trademarks of Asprise. This page is an independent write up and is not affiliated with the vendor. Behaviour of the SDK depends on your images, DPI and Windows build, so test on your own scans.
 
 <!-- m:0c356aabf6 -->
+
